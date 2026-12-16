@@ -21,7 +21,7 @@ int main() {
 
     cout << "CAR degeri: " << bugun << endl;
     return 0;
-}v
+}
 ```
 ## Kaynak
 [cppreference - Enumeration declaration](https://en.cppreference.com/w/cpp/language/enum)
